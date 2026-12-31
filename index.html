@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anastasiia Yurchuk Portfolio</title>
+<meta name="description" content="Anastasiia Yurchuk: independent Brand, Marketing &amp; Growth Strategist based in Dubai. Brand strategy, market entry and commercial growth.">
+<meta property="og:title" content="Anastasiia Yurchuk · Brand, Marketing &amp; Growth Strategist">
+<meta property="og:description" content="Building brands from the ground up, bringing them to new markets and turning strategy into commercial growth.">
+<meta property="og:image" content="img/portrait.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE a strategist's studio site: calm, senior, editorial
+   IDEA a brand agency's case-study book: black and paper pages, big sentence-case statements, work shown as plates
+   PICTURE her portrait plate in the opening, then each project's real material (sites, events, campaigns)
+   COLOUR black #111, paper #F5F4F0, stone #C8C5BF, burgundy #702B3B for figures and the contact field
+   TYPE Inter Tight 600 display, Inter text
+   LAYOUT statement across the top, portrait + about beneath; projects as full-width bands; phone stacks everything */
+:root{color-scheme:dark;--blk:#111111;--paper:#F5F4F0;--stone:#C8C5BF;--wine:#702B3B;--wine2:#8d3a4d;--line:#2b2928;--panel:#1a1918;--sub:#a8a39c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--blk);color:var(--paper);font:16px/1.6 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,7vw,110px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.lightb{background:var(--paper);color:var(--blk)}
+.lightb .sub{color:#5f5a54}
+.d{font-family:"Inter Tight","Inter Display",Inter,sans-serif;font-weight:600;letter-spacing:-.035em;line-height:1.02;margin:0;text-wrap:balance}
+h2.d{font-size:clamp(34px,5vw,60px)}
+h3{font-size:17px;font-weight:600;margin:0 0 6px;letter-spacing:-.005em}
+p{margin:0 0 14px;max-width:64ch}
+.sub{color:var(--sub)}
+.kick{font-size:14px;color:var(--sub);margin:0 0 18px}
+.lightb .kick{color:#5f5a54}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--blk) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:14px max(5vw,16px)}
+nav .me{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:16px;text-decoration:none;letter-spacing:-.01em}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 24px;list-style:none;margin:0;padding:0;font-size:14px}
+nav ul a{text-decoration:none;color:var(--sub)}
+nav ul a:hover{color:var(--paper)}
+nav .cta{background:var(--paper);color:var(--blk);padding:8px 16px;border-radius:99px;font-weight:600;font-size:14px;text-decoration:none}
+
+/* hero */
+.hero{padding-top:clamp(36px,5vw,72px)}
+.state{font-size:clamp(46px,9vw,124px);line-height:.94;letter-spacing:-.05em}
+.state span{color:var(--stone);font-weight:300}
+.hrow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:1px solid var(--paper);margin-top:clamp(24px,3vw,40px);padding-top:14px;font-size:15px}
+.hrow b{font-weight:600}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);margin-top:clamp(36px,5vw,64px)}
+.plate{background:var(--wine);overflow:hidden;aspect-ratio:4/5}
+.plate img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.about{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.about h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:22px}
+.about p{color:#d9d4cd}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.figs div{padding:18px 14px 6px 0}
+.figs b{display:block;font-family:"Inter Tight","Inter Display",Inter,sans-serif;font-weight:600;font-size:clamp(34px,4vw,54px);line-height:1;letter-spacing:-.04em;white-space:nowrap}
+.figs small{display:block;font-size:13.5px;color:var(--sub);margin-top:8px;line-height:1.35}
+
+/* expertise */
+.xgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:0 36px;margin-top:clamp(28px,4vw,52px)}
+.xgrid div{border-top:1px solid #cfcac3;padding:18px 0 24px}
+.xgrid i{font-style:normal;font-size:13.5px;color:var(--wine);font-weight:600;display:block;margin-bottom:10px}
+.xgrid p{font-size:15px;color:#4a4540;margin:0}
+.twocol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end}
+.twocol p{margin:0;font-size:18px}
+
+/* index */
+.idx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;margin-top:clamp(28px,4vw,52px)}
+.idx h3{font-size:14px;color:var(--sub);font-weight:500;margin-bottom:6px}
+.idx a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line);text-decoration:none}
+.idx a:hover b{color:var(--stone)}
+.idx b{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:clamp(20px,2.2vw,28px);letter-spacing:-.025em}
+.idx span{font-size:14px;color:var(--sub);text-align:right}
+
+/* project */
+.proj{border-top:1px solid var(--line)}
+.proj.lightb{border-top:0}
+.phead{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:20px 48px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.pname{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:15px;letter-spacing:.01em;margin:0 0 14px;color:var(--stone)}
+.lightb .pname{color:var(--wine)}
+.phead h2{font-size:clamp(34px,5vw,64px)}
+.meta{display:grid;gap:10px;font-size:14.5px}
+.meta div{border-top:1px solid var(--line);padding-top:8px}
+.lightb .meta div,.lightb .blk,.lightb .built div{border-color:#cfcac3}
+.meta small{display:block;font-size:13px;color:var(--sub)}
+.lightb .meta small{color:#6b655f}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.links a{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border:1px solid #4a4642;border-radius:99px;font-size:14px;text-decoration:none}
+.links a:hover{background:var(--paper);color:var(--blk);border-color:var(--paper)}
+.lightb .links a{border-color:#b9b4ad}
+.lightb .links a:hover{background:var(--blk);color:var(--paper)}
+.cs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;margin-bottom:clamp(28px,4vw,48px)}
+.blk{border-top:1px solid var(--line);padding-top:14px}
+.blk h3{font-size:14px;color:var(--sub);font-weight:500}
+.lightb .blk h3{color:#6b655f}
+.blk p{font-size:17px;line-height:1.55}
+.built{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:0 36px;margin-bottom:clamp(28px,4vw,48px)}
+.built div{border-top:1px solid var(--line);padding:16px 0 20px}
+.built p{font-size:15px;color:#cfc9c2;margin:0}
+.lightb .built p{color:#4a4540}
+.lbl{font-size:14px;color:var(--sub);margin:0 0 12px}
+.lightb .lbl{color:#6b655f}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));background:var(--wine);color:#fff;margin-bottom:clamp(28px,4vw,48px)}
+.stats div{padding:22px 20px 20px;border-right:1px solid rgba(255,255,255,.18)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:"Inter Tight","Inter Display",Inter,sans-serif;font-weight:600;font-size:clamp(34px,4.4vw,60px);line-height:1;letter-spacing:-.04em;white-space:nowrap}
+.stats small{display:block;font-size:14px;color:#ecd6db;margin-top:10px;line-height:1.35}
+.gal{display:grid;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;background:var(--panel)}
+.g-lipss{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.g-lipss .tall{grid-column:1/-1}
+.g-lipss img{height:auto}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+figure{margin:0}
+.gal>a,.cg a,.dbody a{display:block}
+figcaption{font-size:13.5px;color:var(--sub);margin-top:8px}
+.lightb figcaption{color:#6b655f}
+.video{position:relative;display:block;text-decoration:none}
+.video::after{content:"";position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(17,17,17,.72) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%23fff'/%3E%3C/svg%3E") center/34px no-repeat}
+.evt{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px;margin-top:12px}
+.evt img{width:100%;height:100%;object-fit:cover}
+.shot{background:var(--panel);display:grid;place-items:center;padding:clamp(14px,2vw,28px)}
+.shot img{width:auto;max-height:520px;height:auto;object-fit:contain}
+.press{margin-top:18px;padding:14px 16px;border-left:3px solid var(--wine2);background:var(--panel);font-size:15px;max-width:none}
+.closing{font-family:"Inter Tight",Inter,sans-serif;font-weight:500;font-size:clamp(22px,2.6vw,32px);letter-spacing:-.025em;line-height:1.2;margin:clamp(28px,4vw,48px) 0 0;max-width:30ch}
+
+/* AFM big idea + ecosystem */
+.idea{background:var(--blk);color:var(--paper);padding:clamp(28px,4vw,56px);margin-bottom:clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:24px 56px;align-items:end}
+.idea .d{font-size:clamp(36px,5.4vw,72px);font-weight:300;letter-spacing:-.045em}
+.idea .d b{font-weight:600;display:block;font-size:.42em;letter-spacing:.02em;margin-bottom:14px;color:var(--stone)}
+.idea p{color:#d9d4cd;font-size:17px}
+.eco{margin-bottom:clamp(28px,4vw,48px)}
+.master{background:var(--wine);color:#fff;text-align:center;padding:22px 16px;max-width:520px;margin:0 auto}
+.master small{display:block;font-size:13px;color:#ecd6db}
+.master b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-size:24px;letter-spacing:-.02em;margin:4px 0 2px}
+.stem{width:1px;height:28px;background:#9a948d;margin:0 auto}
+.kids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border-top:1px solid #9a948d;padding-top:28px;position:relative}
+.kids div{background:#fff;border:1px solid #d8d3cc;padding:16px;position:relative}
+.kids div::before{content:"";position:absolute;top:-29px;left:50%;width:1px;height:28px;background:#9a948d}
+.kids div.fut{background:transparent;border-style:dashed}
+.kids b{display:block;font-size:16px;margin-bottom:8px}
+.kids span{display:block;font-size:14px;color:#5f5a54;line-height:1.5}
+.motto{text-align:center;font-family:"Inter Tight",Inter,sans-serif;font-weight:500;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.02em;margin:24px auto 0;max-width:none}
+
+/* additional work */
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(28px,4vw,48px)}
+details{background:#fff;border:1px solid #dcd7d0}
+summary{list-style:none;cursor:pointer;padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary small{grid-column:1/-1;font-size:13px;color:#6b655f}
+summary b{font-family:"Inter Tight",Inter,sans-serif;font-size:24px;letter-spacing:-.025em;font-weight:600}
+summary em{font-style:normal;grid-column:1;font-size:15px;color:#3a3632}
+summary::after{content:"+";grid-column:2;grid-row:2;font-size:26px;line-height:1;color:var(--wine);align-self:start}
+details[open] summary::after{content:"–"}
+summary:focus-visible{outline:2px solid var(--wine);outline-offset:-2px}
+.dbody{padding:0 22px 22px;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:18px}
+.dbody p{font-size:15px;color:#3a3632;margin:0 0 10px}
+.dbody img{width:150px;height:200px;object-fit:cover;object-position:top}
+.dbody .links{margin-top:6px}
+
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;padding:0;list-style:none}
+.chips li{border:1px solid #4a4642;border-radius:99px;padding:8px 16px;font-size:15px}
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(24px,3vw,40px)}
+.cg img{width:100%;aspect-ratio:1.22;object-fit:cover;object-position:top}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;margin-top:clamp(28px,4vw,52px)}
+.svc div{border-top:1px solid var(--line);padding:20px 0 28px}
+.svc i{font-style:normal;font-size:13.5px;color:var(--stone);display:block;margin-bottom:10px}
+.svc p{font-size:15px;color:#cfc9c2;margin:0 0 10px}
+.svc small{display:block;font-size:14px;color:var(--sub);line-height:1.5}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:clamp(28px,4vw,52px);counter-reset:s}
+.steps div{border-top:3px solid var(--blk);padding-top:14px}
+.steps div:last-child{border-color:var(--wine)}
+.steps i{font-style:normal;font-size:13.5px;color:#6b655f;display:block}
+.steps b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-size:26px;letter-spacing:-.03em;margin:4px 0 8px}
+.steps p{font-size:15px;color:#4a4540;margin:0}
+
+.contact{background:var(--wine);color:#fff}
+.contact .kick{color:#ecd6db}
+.contact .d{font-size:clamp(44px,8vw,112px);letter-spacing:-.05em;line-height:.95}
+.contact p.lead{font-size:19px;color:#f3e3e7;margin-top:24px;max-width:56ch}
+.lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:16px;margin-top:clamp(28px,4vw,48px)}
+.line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #fff;padding-top:14px}
+.line small{display:block;font-size:13.5px;color:#ecd6db}
+.line a{font-size:clamp(19px,2.2vw,26px);font-weight:500;text-decoration:none;overflow-wrap:anywhere}
+button.copy{font:inherit;font-size:14px;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;cursor:pointer}
+button.copy:hover{background:rgba(255,255,255,.12)}
+.based{margin-top:28px;font-size:14px;color:#ecd6db}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+footer{padding:22px max(5vw,16px);font-size:13.5px;color:var(--sub);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+@media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.kids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+.hgrid,.cs,.phead,.idea,.twocol,.idx,.more,.g-lipss,.evt{grid-template-columns:minmax(0,1fr)}
+.g-lipss .tall{grid-column:auto}
+.figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cg,.g3{grid-template-columns:minmax(0,1fr)}
+.plate{aspect-ratio:4/4.4}
+}
+@media(max-width:600px){
+nav ul{display:none}
+.svc,.steps{grid-template-columns:minmax(0,1fr)}
+.kids{grid-template-columns:minmax(0,1fr)}
+.kids div::before{display:none}
+.stats div{border-right:0;border-bottom:1px solid rgba(255,255,255,.18)}
+.dbody{grid-template-columns:minmax(0,1fr)}
+.dbody img{width:100%;height:220px}
+.idx span{text-align:left}
+.idx a{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#top">Anastasiia Yurchuk</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#work">Selected work</a></li>
+      <li><a href="#services">Services</a></li>
+    </ul>
+    <a class="cta" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <p class="kick">Anastasiia Yurchuk · Selected work</p>
+    <h1 class="d state">Brand strategy.<br><span>Marketing.</span><br>Business growth.</h1>
+    <div class="hrow"><span><b>Independent Brand, Marketing &amp; Growth Strategist</b></span><span>Dubai · Europe · Worldwide</span></div>
+    <p style="font-size:clamp(19px,2vw,24px);line-height:1.35;margin-top:20px;max-width:40ch;color:#d9d4cd">Building brands from the ground up, bringing them to new markets and turning strategy into commercial growth.</p>
+    <div class="hgrid" id="about">
+      <div class="plate"><img src="img/portrait.jpg" alt="Portrait of Anastasiia Yurchuk"></div>
+      <div class="about">
+        <div>
+          <h2 class="d">I build brands with a business mindset.</h2>
+          <p>I’m Anastasiia Yurchuk, a Brand, Marketing &amp; Growth Strategist with over 7 years of experience across European and Middle Eastern markets.</p>
+          <p>My expertise spans luxury, fashion, beauty, FMCG, real estate, technology and finance, with a strong focus on brand development, market entry, strategic positioning and business growth.</p>
+          <p>Alongside my corporate career, I collaborate with selected businesses and founders on independent projects, bringing strategic expertise, creative vision and hands-on execution.</p>
+          <p>From developing a brand from scratch to repositioning an existing business or introducing an international brand to a new market, I build marketing strategies designed to create long-term business value.</p>
+        </div>
+        <div class="figs">
+          <div><b>7+</b><small>years of international experience</small></div>
+          <div><b>4M+</b><small>campaign reach</small></div>
+          <div><b>230+</b><small>influencer collaborations</small></div>
+          <div><b>7</b><small>industry sectors</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band lightb" id="expertise">
+  <div class="wrap">
+    <div class="twocol"><h2 class="d">From business ambition to brand reality.</h2><p class="sub">Seven areas I lead, from the first strategic question to the final campaign.</p></div>
+    <div class="xgrid" id="xp"></div>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="twocol"><h2 class="d">Selected work</h2><p class="sub">Independent collaborations and corporate projects across different industries, showing my approach to brand building, market expansion and commercial growth.</p></div>
+    <div class="idx">
+      <div><h3>Featured case studies</h3>
+        <a href="#lipss"><b>LIPSS</b><span>International market entry</span></a>
+        <a href="#afm-dev"><b>AFM Developments</b><span>Brand creation &amp; architecture</span></a>
+        <a href="#miruna"><b>Miruna</b><span>Brand building &amp; commercial growth</span></a>
+        <a href="#rare"><b>RARE Paris</b><span>Market expansion &amp; PR</span></a>
+        <a href="#afm-prop"><b>AFM Properties</b><span>Brand transformation</span></a>
+      </div>
+      <div><h3>Additional selected work</h3>
+        <a href="#more"><b>Sinata Design</b><span>Market positioning &amp; digital growth</span></a>
+        <a href="#more"><b>@fakerstrom</b><span>Personal branding &amp; luxury partnerships</span></a>
+        <a href="#more"><b>International Exhibition Company</b><span>B2B marketing &amp; communications</span></a>
+        <a href="#more"><b>Ohara</b><span>Creative direction &amp; brand communication</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIPSS -->
+<article class="band proj lightb" id="lipss">
+  <div class="wrap">
+    <div class="phead">
+      <div><p class="pname">LIPSS · Beauty &amp; FMCG · UAE · Independent project</p><h2 class="d">Bringing a European beauty brand to the Middle East.</h2>
+        <div class="links"><a href="https://lipssuae.com" target="_blank" rel="noopener">Website lipssuae.com ↗</a><a href="https://www.instagram.com/p/DhVISgUttUd/" target="_blank" rel="noopener">Watch the event video ↗</a><a href="https://www.instagram.com/lipss.uae/" target="_blank" rel="noopener">Instagram @lipss.uae ↗</a></div></div>
+      <div class="meta"><div><small>Role</small>Regional Marketing Manager</div><div><small>Period</small>November 2026 – present</div><div><small>Expertise</small>Market entry, brand strategy, website development, PR &amp; experiential marketing</div></div>
+    </div>
+    <div class="cs">
+      <div class="blk"><h3>The challenge</h3><p>Introduce an established Ukrainian beauty brand to the UAE market, building its local marketing infrastructure, consumer awareness, digital presence and commercial opportunities from the ground up.</p></div>
+      <div class="blk"><h3>The strategy</h3><p>An integrated market entry approach that combines local consumer relevance with the brand’s established European identity, focused on a recognisable local presence, consumer trust and the foundation for long-term regional expansion.</p></div>
+    </div>
+    <p class="lbl">What I built</p>
+    <div class="built">
+      <div><h3>Market entry &amp; brand strategy</h3><p>UAE go-to-market strategy, regional positioning, marketing roadmap and annual promotional calendar.</p></div>
+      <div><h3>Website design &amp; development</h3><p>Independently designed and built the local brand website: architecture, product presentation, copywriting and customer experience.</p></div>
+      <div><h3>PR &amp; influencer marketing</h3><p>Local influencer strategy, creator relationships, and creative PR packaging and product gifting experiences.</p></div>
+      <div><h3>Experiential marketing</h3><p>Conceived and ran the brand’s first private influencer event in Dubai: concept, venue partnership, guest selection, styling, gifting and content direction.</p></div>
+      <div><h3>Creative &amp; campaign direction</h3><p>Advertising concepts, campaign messaging, seasonal initiatives and locally relevant brand communication.</p></div>
+      <div><h3>Retail &amp; commercial expansion</h3><p>Initiated partnerships with beauty retailers, salons and potential distribution channels.</p></div>
+    </div>
+    <div class="stats">
+      <div><b>+82%</b><small>Instagram community growth around the first event</small></div>
+      <div><b>01</b><small>first private influencer event in Dubai</small></div>
+      <div><b>100%</b><small>independent website development</small></div>
+      <div><b>360°</b><small>regional market launch approach</small></div>
+    </div>
+    <div class="gal g-lipss">
+      <a class="tall" href="https://lipssuae.com" target="_blank" rel="noopener"><img src="img/lipss_site.jpg" alt="LIPSS UAE website homepage designed and built by Anastasiia"></a>
+      <a href="https://lipssuae.com" target="_blank" rel="noopener"><img src="img/lipss_shop.jpg" alt="LIPSS UAE website shop section"></a>
+      <a href="https://lipssuae.com" target="_blank" rel="noopener"><img src="img/lipss_community.jpg" alt="LIPSS UAE website community section"></a>
+    </div>
+    <figcaption>The LIPSS UAE website, designed and built independently.</figcaption>
+    <div class="evt">
+      <a class="video" href="https://www.instagram.com/p/DhVISgUttUd/" target="_blank" rel="noopener"><img src="img/lipss_event1.jpg" alt="LIPSS private Christmas influencer event in Dubai"></a>
+      <a href="https://www.instagram.com/p/DhVISgUttUd/" target="_blank" rel="noopener"><img src="img/lipss_event_strip.jpg" alt="Frames from the LIPSS Christmas event video: guests, gingerbread houses, branded gifting"></a>
+    </div>
+    <figcaption>“Christmas, the LIPSS way”: the brand’s first private influencer event in Dubai, December 2026. Tap to watch.</figcaption>
+  </div>
+</article>
+
+<!-- AFM DEVELOPMENTS -->
+<article class="band proj lightb" id="afm-dev" style="padding-top:0">
+  <div class="wrap" style="border-top:1px solid #cfcac3;padding-top:clamp(56px,7vw,110px)">
+    <div class="phead">
+      <div><p class="pname">AFM Developments · Real estate · Full brand creation · Corporate project</p><h2 class="d">The Architecture of Feeling.</h2>
+        <div class="links"><a href="https://afmdevelopments.com" target="_blank" rel="noopener">Website afmdevelopments.com ↗</a><a href="https://www.instagram.com/afmdevelopments/" target="_blank" rel="noopener">Instagram @afmdevelopments ↗</a><a href="https://ae.linkedin.com/company/afm-developments" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
+      <div class="meta"><div><small>Expertise</small>Brand strategy, brand architecture, corporate identity &amp; creative direction</div><div><small>Scope</small>Full branding, from philosophy and naming of the idea to identity, messaging and website</div></div>
+    </div>
+    <div class="cs">
+      <div class="blk"><h3>The challenge</h3><p>Develop a distinctive brand identity for a real estate developer and a cohesive strategic framework capable of connecting an expanding portfolio of residential developments. The company started with no profile or website.</p></div>
+      <div class="blk"><h3>The approach</h3><p>An emotion-led brand philosophy that redefines real estate beyond buildings, square metres and specifications, placing human experience at the centre and connecting architecture with identity, emotion, lifestyle and belonging.</p></div>
+    </div>
+    <div class="idea">
+      <p class="d"><b>The big idea</b>The Architecture of Feeling.</p>
+      <p>Architecture is not simply about the spaces we create. It is about the way those spaces make people feel.</p>
+    </div>
+    <p class="lbl">What I built</p>
+    <div class="built">
+      <div><h3>Master brand strategy</h3><p>Overarching positioning, strategic differentiation, brand philosophy and the core communication concept.</p></div>
+      <div><h3>Corporate identity &amp; storytelling</h3><p>Corporate narrative, About Us, brand messaging, tone of voice and verbal identity, plus the company profile for sales and partners.</p></div>
+      <div><h3>Brand architecture</h3><p>A complete architecture connecting the master brand with its individual residential developments.</p></div>
+      <div><h3>Development portfolio strategy</h3><p>A framework where every development has its own positioning, narrative and creative identity while staying connected to the master brand.</p></div>
+      <div><h3>Creative direction</h3><p>The brand philosophy translated into one visual and creative direction across corporate and project-level communication.</p></div>
+      <div><h3>Website &amp; launch materials</h3><p>Website structure and copy, creative briefs for designers and developers, and production from concept to delivery.</p></div>
+    </div>
+    <p class="lbl">The brand ecosystem</p>
+    <div class="eco">
+      <div class="master"><small>Master brand</small><b>AFM Developments</b><small>The Architecture of Feeling</small></div>
+      <div class="stem"></div>
+      <div class="kids">
+        <div><b>Development</b><span>Individual positioning<br>Unique narrative<br>Creative identity</span></div>
+        <div><b>Development</b><span>Individual positioning<br>Unique narrative<br>Creative identity</span></div>
+        <div><b>Development</b><span>Individual positioning<br>Unique narrative<br>Creative identity</span></div>
+        <div class="fut"><b>Future projects</b><span>Individual positioning<br>Unique narrative<br>Creative identity</span></div>
+      </div>
+      <p class="motto">One master brand. Multiple expressions. A shared philosophy.</p>
+    </div>
+    <div class="cs" style="margin-bottom:0;align-items:start">
+      <div class="blk"><h3>Strategic outcome</h3><p>A fully developed brand platform with distinctive market positioning, a consistent corporate narrative and scalable brand architecture built to support future developments.</p><p class="closing" style="margin-top:18px">A brand that connects places, people and emotions.</p></div>
+      <a href="https://www.instagram.com/afmdevelopments/" target="_blank" rel="noopener"><img src="img/afm_dev.jpg" alt="AFM Developments brand content: interiors, before and after, flagship developments" style="width:100%"></a>
+    </div>
+  </div>
+</article>
+
+<!-- MIRUNA -->
+<article class="band proj" id="miruna">
+  <div class="wrap">
+    <div class="phead">
+      <div><p class="pname">Miruna · Fashion &amp; e-commerce · Brand building &amp; growth</p><h2 class="d">From 28 products to a positioned fashion brand.</h2>
+        <div class="links"><a href="https://www.instagram.com/miruna.studio/" target="_blank" rel="noopener">Explore Miruna on Instagram ↗</a><a href="https://miruna.io" target="_blank" rel="noopener">Website miruna.io ↗</a></div></div>
+      <div class="meta"><div><small>Expertise</small>Brand strategy, growth marketing, creative direction &amp; marketing leadership</div></div>
+    </div>
+    <div class="cs">
+      <div class="blk"><h3>The challenge</h3><p>Miruna had 28 products but no defined identity, clear positioning, structured communication or influencer marketing strategy. The goal: turn a product assortment into a recognisable fashion brand with a marketing ecosystem and commercial growth potential.</p></div>
+      <div class="blk"><h3>The strategy</h3><p>A complete brand and growth strategy combining positioning, collection storytelling, creative production, influencer marketing, PR, social media and customer retention.</p></div>
+    </div>
+    <div class="stats">
+      <div><b>3M+</b><small>accounts reached through campaigns and influencer activity</small></div>
+      <div><b>400+</b><small>orders supported through marketing initiatives</small></div>
+      <div><b>150+</b><small>influencer collaborations</small></div>
+      <div><b>3,000+</b><small>organic followers gained in four months</small></div>
+    </div>
+    <p class="lbl">What I built</p>
+    <div class="built">
+      <div><h3>Brand development</h3><p>Positioning, communication direction, collection structure and campaign concepts.</p></div>
+      <div><h3>Growth marketing</h3><p>An integrated growth strategy for organic visibility, customer acquisition and commercial performance.</p></div>
+      <div><h3>Influencer marketing &amp; PR</h3><p>An influencer ecosystem, media relationships, brand collaborations and product seeding.</p></div>
+      <div><h3>Creative direction</h3><p>Campaign concepts, photoshoots, content production, brand events and influencer activations.</p></div>
+      <div><h3>Digital experience &amp; CRM</h3><p>Website structure and brand experience, plus email flows for retention and repeat purchases.</p></div>
+      <div><h3>Marketing leadership</h3><p>Recruited and managed the marketing team, with a structured approach to planning and execution.</p></div>
+    </div>
+    <div class="gal g3">
+      <a href="https://www.instagram.com/miruna.studio/" target="_blank" rel="noopener"><img src="img/miruna.jpg" alt="Miruna campaign image with Instagram insights showing 371,726 views"></a>
+      <a href="https://www.instagram.com/miruna.studio/" target="_blank" rel="noopener" style="display:block"><img src="img/miruna_week.jpg" alt="Miruna weekly lookbook campaign, Monday to Sunday" style="object-fit:contain;background:#fff"></a>
+      <a href="https://www.instagram.com/miruna.studio/" target="_blank" rel="noopener" style="display:block"><img src="img/miruna_event.jpg" alt="Miruna brand event on a terrace facing the Burj Al Arab"></a>
+    </div>
+    <p class="press">Featured in <b>L’Officiel Arabia</b>, <b>Khaleej Times</b> and regional media.</p>
+    <div class="cs" style="margin:clamp(36px,5vw,64px) 0 0;align-items:center">
+      <div class="gal g2"><a href="https://www.instagram.com/miruna.studio/" target="_blank" rel="noopener" style="display:block"><img src="img/ai1.jpg" alt="Still from the Miruna Goes to the World AI campaign" style="aspect-ratio:16/9"></a><a href="https://www.instagram.com/miruna.studio/" target="_blank" rel="noopener" style="display:block"><img src="img/ai2.jpg" alt="Still from the La Dolce Vita AI campaign" style="aspect-ratio:16/9"></a></div>
+      <div><h3 style="font-size:20px">AI campaign development &amp; creative production</h3><p class="sub" style="font-size:15.5px">Two campaigns developed with my team using AI in the creative production process. <b style="color:var(--paper)">La Dolce Vita</b> told the collection’s Mediterranean story; <b style="color:var(--paper)">Miruna Goes to the World</b> followed Miruna through London, Monaco and beyond to support the international launch. My role: concept, creative direction, moodboards, storytelling and production oversight.</p></div>
+    </div>
+  </div>
+</article>
+
+<!-- RARE -->
+<article class="band proj" id="rare">
+  <div class="wrap">
+    <div class="phead">
+      <div><p class="pname">RARE Paris · Beauty · International market expansion</p><h2 class="d">Building local relevance for a French beauty brand.</h2>
+        <div class="links"><a href="https://www.instagram.com/reel/C6Vk71_JMxm/" target="_blank" rel="noopener">Campaign reel ↗</a><a href="https://www.linkedin.com/posts/anastasiia-yurchuk-a1b05b212_eventorganizationdubai-marketingdubai-ugcPost-7260155925259304960-rNcT" target="_blank" rel="noopener">Activation on LinkedIn ↗</a><a href="https://www.instagram.com/rareparis.uae/" target="_blank" rel="noopener">Instagram @rareparis.uae ↗</a></div></div>
+      <div class="meta"><div><small>Expertise</small>Market expansion, influencer marketing, PR &amp; retail marketing</div></div>
+    </div>
+    <div class="cs">
+      <div class="blk"><h3>The challenge</h3><p>RARE Paris was entering the UAE through B2B distribution and needed stronger consumer awareness, local positioning and visibility in a competitive regional beauty market.</p></div>
+      <div class="blk"><h3>The strategy</h3><p>A local marketing approach built on consumer trust, visibility and commercial expansion through influencer partnerships, PR and offline experiences.</p></div>
+    </div>
+    <div class="stats">
+      <div><b>1M+</b><small>accounts reached</small></div>
+      <div><b>80+</b><small>influencer collaborations</small></div>
+      <div><b>30+</b><small>distribution locations supported</small></div>
+    </div>
+    <div class="cs" style="margin-bottom:0;align-items:start">
+      <div>
+        <p class="lbl">What I built</p>
+        <div class="built" style="grid-template-columns:minmax(0,1fr);margin-bottom:0">
+          <div><h3>Regional marketing strategy</h3><p>Executed the UAE strategy, adapting the brand’s communication to the local market.</p></div>
+          <div><h3>Influencer ecosystem</h3><p>Influencer partnerships, product seeding campaigns and creator relationships.</p></div>
+          <div><h3>PR &amp; community development</h3><p>PR communication, social media direction, content planning and consumer engagement.</p></div>
+          <div><h3>Experiential marketing</h3><p>Pop-ups, exhibitions and offline brand activations.</p></div>
+          <div><h3>Strategic partnerships</h3><p>Collaborations in beauty and wellness supporting visibility and distribution.</p></div>
+        </div>
+      </div>
+      <a class="shot" href="https://www.instagram.com/reel/C6Vk71_JMxm/" target="_blank" rel="noopener"><img src="img/rare.jpg" alt="RARE Paris UAE Instagram profile"></a>
+    </div>
+    <p class="closing">Connecting international brand identity with local consumer behaviour and commercial opportunity.</p>
+  </div>
+</article>
+
+<!-- AFM PROPERTIES -->
+<article class="band proj" id="afm-prop">
+  <div class="wrap">
+    <div class="phead">
+      <div><p class="pname">AFM Properties · Real estate · Brand transformation</p><h2 class="d">Repositioning a real estate business for its next stage of growth.</h2>
+        <div class="links"><a href="https://afmproperties.ae" target="_blank" rel="noopener">Website afmproperties.ae ↗</a><a href="https://www.instagram.com/afmproperties/" target="_blank" rel="noopener">Instagram @afmproperties ↗</a></div></div>
+      <div class="meta"><div><small>Expertise</small>Rebranding, digital transformation &amp; marketing operations</div></div>
+    </div>
+    <div class="cs">
+      <div class="blk"><h3>The challenge</h3><p>The company needed clearer positioning, stronger digital communication and a more structured marketing operation to support its business objectives.</p></div>
+      <div class="blk"><h3>The strategy</h3><p>A brand transformation to modernise the identity, make communication consistent and build a stronger marketing infrastructure.</p></div>
+    </div>
+    <div class="cs" style="margin-bottom:0;align-items:start">
+      <div>
+        <p class="lbl">What I built</p>
+        <ul style="margin:0;padding:0;list-style:none" id="afmp"></ul>
+        <div class="blk" style="margin-top:24px"><h3>Strategic impact</h3><p>A refreshed brand image, clearer market positioning, stronger digital presence and consistent communication across channels, with a structured workflow that improved team coordination and execution.</p></div>
+      </div>
+      <figure><a href="https://afmproperties.ae" target="_blank" rel="noopener"><img src="img/afm_site.jpg" alt="AFM Properties website homepage" style="width:100%"></a><figcaption>The new AFM Properties website.</figcaption></figure>
+    </div>
+  </div>
+</article>
+
+<!-- ADDITIONAL -->
+<section class="band lightb" id="more">
+  <div class="wrap">
+    <div class="twocol"><h2 class="d">Additional selected work</h2><p class="sub">Projects that show the range of my experience. Open a card for the details.</p></div>
+    <div class="more">
+      <details><summary><small>Interior design · UAE market growth</small><b>Sinata Design</b><em>Strengthening the digital presence of an interior design studio.</em></summary>
+        <div class="dbody"><div><p>A marketing strategy to increase visibility, strengthen digital communication and reach the right audiences in the UAE interior design market.</p><p><b>Scope:</b> marketing strategy, creative team management, content direction, Meta advertising, brand events and activations.</p><p><b>Outcome:</b> stronger digital presence, better audience engagement and more consistent brand communication.</p><div class="links"><a href="https://www.instagram.com/sinata.design/" target="_blank" rel="noopener">Instagram @sinata.design ↗</a></div></div><a href="https://www.instagram.com/sinata.design/" target="_blank" rel="noopener"><img src="img/sinata.jpg" alt="Sinata Design Instagram grid"></a></div></details>
+      <details><summary><small>Luxury fashion · Sweden · Personal branding</small><b>@fakerstrom</b><em>Connecting a Scandinavian fashion personality with international luxury brands.</em></summary>
+        <div class="dbody"><div><p>Supported the positioning and commercial collaborations of a Swedish fashion influencer, combining creative content with international brand partnerships.</p><p><b>Scope:</b> luxury brand collaborations, Instagram and TikTok content, campaign coordination, positioning, brand activations and travel coordination.</p><p><b>Outcome:</b> stronger luxury positioning, international brand partnerships and consistent campaign execution.</p><div class="links"><a href="https://www.instagram.com/fakerstrom/" target="_blank" rel="noopener">Explore @fakerstrom ↗</a></div></div><a href="https://www.instagram.com/fakerstrom/" target="_blank" rel="noopener"><img src="img/fakerstrom.jpg" alt="fakerstrom Instagram grid"></a></div></details>
+      <details><summary><small>B2B · International exhibitions · Corporate communications</small><b>International Exhibition Company</b><em>Building professional visibility in an international B2B market.</em></summary>
+        <div class="dbody" style="grid-template-columns:minmax(0,1fr)"><div><p>Digital communication and content direction for an international exhibition stand-building company, supporting stronger positioning in the global exhibition industry.</p><p><b>Scope:</b> B2B LinkedIn strategy, industry articles, corporate storytelling, website communication, digital marketing and visual presentation.</p><p><b>Outcome:</b> improved professional visibility, stronger B2B positioning and consistent corporate communication.</p><div class="links"><a href="https://alpacaexpogroup.com" target="_blank" rel="noopener">Website alpacaexpogroup.com ↗</a><a href="https://alpacaexpogroup.com/market-reloaded/" target="_blank" rel="noopener">Article: Market reloaded ↗</a><a href="https://alpacaexpogroup.com/spribe-announced-launch-of-aviator-game-at-sigma-europe-2023/" target="_blank" rel="noopener">Article: Spribe at SiGMA Europe ↗</a><a href="https://alpacaexpogroup.com/softswiss-at-sigma-europe-2023/" target="_blank" rel="noopener">Article: SOFTSWISS at SiGMA Europe ↗</a></div></div></div></details>
+      <details><summary><small>Premium retail · Creative communication</small><b>Ohara</b><em>Elevating the digital presentation of a floral boutique.</em></summary>
+        <div class="dbody"><div><p>A more cohesive visual identity across digital channels, focused on product presentation and creative communication.</p><p><b>Scope:</b> content strategy, visual direction, social media content production and creative coordination.</p><p><b>Outcome:</b> better brand presentation, stronger visual consistency and digital visibility.</p><div class="links"><a href="https://www.instagram.com/ohara_dubai/" target="_blank" rel="noopener">Instagram @ohara_dubai ↗</a></div></div><a href="https://www.instagram.com/ohara_dubai/" target="_blank" rel="noopener"><img src="img/ohara.jpg" alt="Ohara floral boutique Instagram grid"></a></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="industries">
+  <div class="wrap">
+    <div class="twocol"><h2 class="d">Different industries. One strategic mindset.</h2><p class="sub">Cross-industry experience lets me approach marketing beyond industry conventions, combining consumer insight, business objectives and creative thinking.</p></div>
+    <ul class="chips"><li>Real estate &amp; development</li><li>Beauty &amp; FMCG</li><li>Luxury &amp; fashion</li><li>Finance &amp; fintech</li><li>Technology</li><li>Interior design</li><li>B2B &amp; international exhibitions</li><li>E-commerce &amp; retail</li></ul>
+    <p class="lbl" style="margin-top:clamp(40px,5vw,64px)">Creative &amp; digital work</p>
+    <div class="cg">
+      <figure><a href="https://www.instagram.com/leo_beautyclub_premium/" target="_blank" rel="noopener"><img src="img/smm_beauty.jpg" alt="Beauty club Instagram feeds"></a><figcaption><a href="https://www.instagram.com/leo_beautyclub_premium/" target="_blank" rel="noopener">@leo_beautyclub_premium ↗</a></figcaption></figure>
+      <figure><img src="img/smm_lingerie.jpg" alt="Lingerie brand Instagram feeds"><figcaption>Lingerie brand content</figcaption></figure>
+      <figure><a href="https://www.instagram.com/spaceice.ua/" target="_blank" rel="noopener"><img src="img/smm_ice.jpg" alt="Ice cream brand Instagram feeds"></a><figcaption><a href="https://www.instagram.com/spaceice.ua/" target="_blank" rel="noopener">@spaceice.ua ↗</a></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="twocol"><h2 class="d">How I can help your business.</h2><p class="sub">Available for selected independent projects, strategic consulting and long-term marketing partnerships.</p></div>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section class="band lightb" id="approach">
+  <div class="wrap">
+    <h2 class="d">Strategy before execution.</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <p class="kick">Available for selected projects</p>
+    <h2 class="d">Let’s build something that matters.</h2>
+    <p class="lead">Whether you are building a brand, entering a new market or looking for your next growth opportunity, I would love to hear about your business.</p>
+    <div class="lines">
+      <div class="line"><div><small>Email</small><a href="mailto:anastasia.yurchuk@icloud.com">anastasia.yurchuk@icloud.com</a></div><button class="copy" type="button" data-c="anastasia.yurchuk@icloud.com">Copy</button></div>
+      <div class="line"><div><small>Phone</small><a href="tel:+971524862290">+971 52 486 2290</a></div><button class="copy" type="button" data-c="+971524862290">Copy</button></div>
+    </div>
+    <p class="based">Anastasiia Yurchuk · Brand, Marketing &amp; Growth Strategist · Based in Dubai, available internationally</p>
+  </div>
+</section>
+<footer><span>© 2026 Anastasiia Yurchuk</span><span>Brand, Marketing &amp; Growth Strategy · Dubai</span></footer>
+
+<script>
+{
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const xp=[
+["Brand strategy & architecture","Brand creation, positioning, differentiation, brand hierarchy, identity development, storytelling and tone of voice."],
+["Go-to-market & market expansion","Market research, competitive analysis, regional adaptation, product launches, market entry strategies and retail expansion."],
+["Growth & commercial marketing","Customer acquisition, marketing audits, organic and paid growth, retention, CRM, email marketing and performance optimisation."],
+["PR, reputation & communications","Media relations, strategic communications, influencer ecosystems, brand reputation and crisis communication."],
+["Creative direction & digital experience","Creative concepts, campaign development, website strategy and development, content production and visual communication."],
+["Brand experiences & partnerships","Private events, brand activations, product seeding, strategic partnerships and community development."],
+["Marketing leadership & operations","Building marketing departments, recruiting and managing teams, workflows, agency coordination and end-to-end execution."]];
+document.getElementById("xp").innerHTML=xp.map(([t,d],i)=>`<div><i>0${i+1}</i><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
+const svc=[
+["Brand & marketing audit","A full assessment of your positioning, marketing activity, digital presence, customer journey and growth opportunities.","Strategic recommendations, identified gaps and an actionable marketing roadmap."],
+["Brand creation & repositioning","Building a brand from the ground up, or redefining an existing one for its next stage of growth.","Brand strategy, positioning, brand architecture, storytelling, messaging and creative direction."],
+["Go-to-market strategy","Supporting international businesses entering new markets or launching new products.","Market analysis, competitive positioning, launch strategy, marketing roadmap and partnership opportunities."],
+["Growth marketing strategy","Structured strategies for customer acquisition, visibility, retention and commercial growth.","Growth strategy, channel planning, campaign roadmap and performance framework."],
+["PR & brand experiences","Brand awareness through influencer ecosystems, strategic partnerships, PR campaigns, private events and experiential marketing.",""],
+["External marketing leadership","Ongoing senior strategic marketing support for businesses that don’t need a full in-house marketing department.",""]];
+document.getElementById("svc").innerHTML=svc.map(([t,d,x],i)=>`<div><i>0${i+1}</i><h3>${esc(t)}</h3><p>${esc(d)}</p>${x?`<small>Deliverables: ${esc(x)}</small>`:""}</div>`).join("");
+const st=[["Discover","Understanding the business, market, audience and commercial objectives."],["Define","Identifying opportunities, establishing positioning and setting the strategic direction."],["Build","Creating the brand framework, marketing roadmap and creative concepts."],["Execute","Turning strategy into campaigns, digital experiences and commercial initiatives."],["Grow","Measuring performance, optimising and finding new growth opportunities."]];
+document.getElementById("steps").innerHTML=st.map(([t,d],i)=>`<div><i>0${i+1}</i><b>${esc(t)}</b><p>${esc(d)}</p></div>`).join("");
+const afmp=["Brand repositioning and rebranding direction","Corporate messaging and visual communication","Website architecture and content direction","Video concepts and creative production","Influencer marketing and digital campaigns","Social media communication strategy","Marketing workflows and team coordination"];
+document.getElementById("afmp").innerHTML=afmp.map(t=>`<li style="padding:9px 0;border-top:1px solid var(--line);font-size:15.5px;color:#d9d4cd">${esc(t)}</li>`).join("");
+for(const b of document.querySelectorAll("button.copy")){
+  b.addEventListener("click",async()=>{
+    try{await navigator.clipboard.writeText(b.dataset.c);b.textContent="Copied";}catch(e){b.textContent="Select to copy";}
+    setTimeout(()=>{b.textContent="Copy"},1800);
+  });
+}
+}
+</script>
+</body>
+</html>
